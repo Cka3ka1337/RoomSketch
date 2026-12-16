@@ -1,0 +1,8 @@
+build/
+dist/
+EZRoom_backup*/
+tools/old/
+tools/patch_*.py
+tools/shader_part.txt
+__pycache__/
+*.rar

@@ -1,0 +1,2 @@
+#include "ezroom.rc"
+100 RCDATA "..\build\obj\pack.bin"
